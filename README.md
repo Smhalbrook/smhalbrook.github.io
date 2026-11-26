@@ -27,6 +27,35 @@ content/manifest.json GENERATED list of all content
 build.js              zero-dependency build: content/ + template.html → index.html
 ```
 
+## Edit on GitHub
+
+You can update the live site without running any tools on your computer:
+
+1. Open the file you want in [`content/`](https://github.com/Smhalbrook/smhalbrook.github.io/tree/main/content) — projects live in `content/projects/`, journal entries in `content/journal/`, About is `content/about.md`, and chart data is in `content/data/`.
+2. Click the pencil icon to edit.
+3. Make your changes, then **Commit changes** to the `main` branch.
+
+The site rebuilds and goes live in about a minute. If something looks off, check the **Actions** tab in the repo for the latest deploy.
+
+To add a new project, create a file like `content/projects/04-my-project.md` (the number sets the default order) with this front matter at the top:
+
+```markdown
+---
+title: My Project
+date: 2026-12-01
+order: 4
+tags: [forecasting, SQL]
+summary: "One or two sentences — the second layer of depth."
+dashboard: my-chart              # optional: uses content/data/my-chart.json
+dashboard_title: "Weekly volume"  # optional
+---
+
+## The question
+Full write-up in Markdown.
+```
+
+Then commit. You can still run `node build.js` locally first if you want to preview.
+
 ## Add a project
 
 1. Create `content/projects/04-my-project.md` (the number sets the default order; the slug is the rest of the name):
@@ -104,7 +133,7 @@ python3 -m http.server 8000   # then visit http://localhost:8000
 
 **Netlify (drag and drop):** go to <https://app.netlify.com/drop> and drop the whole `it-from-bit-site` folder. Done.
 
-**GitHub Pages:** push this folder to a repo (files at the repo root), then *Settings → Pages → Deploy from a branch → main / root*. Remember to commit the regenerated `index.html` after `node build.js`.
+**GitHub Pages:** every push to `main` (and any manual run from the **Actions** tab) rebuilds the site from `content/` and publishes it to <https://smhalbrook.github.io/>. Editing a Markdown file on GitHub is enough — you do not have to run `node build.js` or commit `index.html`.
 
 **Any static host** (Cloudflare Pages, Vercel, S3): upload the folder as-is. If the host can run a build, set the build command to `node build.js` and the output directory to `.`.
 
