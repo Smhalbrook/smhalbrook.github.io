@@ -1,0 +1,8 @@
+{
+  "label": "Example data — not real",
+  "x": ["W1","W2","W3","W4","W5","W6","W7","W8","W9","W10","W11","W12","W13","W14","W15","W16"],
+  "series": [
+    {"name": "Raw observations", "y": [42,55,38,61,47,70,52,49,76,58,63,81,57,72,88,69], "style": "points"},
+    {"name": "Emerging signal (4-wk mean)", "y": [null,null,null,49.0,50.3,54.0,57.5,54.5,61.8,58.8,61.5,69.5,64.8,68.3,74.5,71.5], "style": "line"}
+  ]
+}

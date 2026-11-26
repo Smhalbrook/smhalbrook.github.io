@@ -1,0 +1,143 @@
+<!doctype html>
+<!-- @generated -->
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stephanie Halbrook — it from bit</title>
+  <meta name="description" content="Stephanie Halbrook — analytics, and the idea that reality emerges from information.">
+  <meta name="theme-color" content="#07080a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2307080a'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23e9b44c'/%3E%3Ccircle cx='7' cy='9' r='1' fill='%238b8f98'/%3E%3Ccircle cx='25' cy='23' r='1' fill='%238b8f98'/%3E%3C/svg%3E">
+  <script>
+    // Runs before paint: enable JS layout and apply the saved motion preference.
+    (function (d) {
+      d.className = d.className.replace('no-js', 'js');
+      try {
+        var m = localStorage.getItem('ifb-motion');
+        if (m) d.setAttribute('data-motion', m);
+        else if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.setAttribute('data-motion', 'reduced');
+      } catch (e) {}
+    })(document.documentElement);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#field" aria-label="Stephanie Halbrook — return to the field">
+      <span class="brand__dot" aria-hidden="true"></span><span class="brand__name">Stephanie Halbrook</span>
+    </a>
+    <nav class="topnav" aria-label="Sections">
+      <ul>
+        <li><a href="#portfolio" data-nav="portfolio">Portfolio</a></li>
+        <li><a href="#journal" data-nav="journal">Journal</a></li>
+        <li><a href="#about" data-nav="about">About</a></li>
+      </ul>
+    </nav>
+    <button class="motion-toggle" type="button" aria-pressed="false" hidden>
+      <span class="motion-toggle__icon" aria-hidden="true"></span>
+      <span class="motion-toggle__label">Reduce motion</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- ===================== FIELD (home) ===================== -->
+    <section class="field" id="field" aria-labelledby="field-title">
+      <canvas class="field__canvas" aria-hidden="true"></canvas>
+
+      <div class="field__intro">
+        <p class="kicker">it&nbsp;from&nbsp;bit</p>
+        <h1 id="field-title" class="field__title">Meaning emerges<br> when you look.</h1>
+        <p class="field__lede">Every point here is a star, and a datum. Observe a node &mdash; hover, focus, or tap &mdash; and it resolves into something real.</p>
+      </div>
+
+      <nav class="nodes" aria-label="Nodes in the field">
+        <a class="node" href="#portfolio" data-node="portfolio" style="--x:24%;--y:60%;--mx:30%;--my:58%">
+          <span class="node__dot" aria-hidden="true"></span>
+          <span class="node__text">
+            <span class="node__label" data-resolve>Portfolio</span>
+            <span class="node__meta">projects &amp; dashboards</span>
+          </span>
+        </a>
+        <a class="node" href="#journal" data-node="journal" style="--x:66%;--y:36%;--mx:52%;--my:69%">
+          <span class="node__dot" aria-hidden="true"></span>
+          <span class="node__text">
+            <span class="node__label" data-resolve>Journal</span>
+            <span class="node__meta">notes on information</span>
+          </span>
+        </a>
+        <a class="node" href="#about" data-node="about" style="--x:74%;--y:72%;--mx:26%;--my:82%">
+          <span class="node__dot" aria-hidden="true"></span>
+          <span class="node__text">
+            <span class="node__label" data-resolve>About</span>
+            <span class="node__meta">the observer</span>
+          </span>
+        </a>
+      </nav>
+
+      <p class="field__status" aria-hidden="true"><!-- @counts --></p>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section class="panel" id="portfolio" aria-labelledby="portfolio-title" data-panel>
+      <div class="panel__inner">
+        <header class="panel__head">
+          <a class="panel__close" href="#field"><span aria-hidden="true">&larr;</span> Return to the field</a>
+          <p class="kicker">01 &middot; Portfolio</p>
+          <h2 id="portfolio-title" class="panel__title" tabindex="-1" data-resolve>Portfolio</h2>
+          <p class="panel__lede">Projects, from a glance to the full story. Each title resolves as you observe it; open a card to go deeper.</p>
+        </header>
+        <div class="cards">
+<!-- @projects -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== JOURNAL ===================== -->
+    <section class="panel" id="journal" aria-labelledby="journal-title" data-panel>
+      <div class="panel__inner">
+        <header class="panel__head">
+          <a class="panel__close" href="#field"><span aria-hidden="true">&larr;</span> Return to the field</a>
+          <p class="kicker">02 &middot; Journal</p>
+          <h2 id="journal-title" class="panel__title" tabindex="-1" data-resolve>Journal</h2>
+          <p class="panel__lede">Notes on information, observation, and the moment numbers become meaning.</p>
+        </header>
+        <div class="entries">
+<!-- @journal -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="panel" id="about" aria-labelledby="about-title" data-panel>
+      <div class="panel__inner">
+        <header class="panel__head">
+          <a class="panel__close" href="#field"><span aria-hidden="true">&larr;</span> Return to the field</a>
+          <p class="kicker">03 &middot; About</p>
+          <h2 id="about-title" class="panel__title" tabindex="-1" data-resolve>About</h2>
+        </header>
+        <div class="about" data-observe>
+<!-- @about -->
+          <blockquote class="wheeler">
+            <p>&ldquo;It from bit. Otherwise put, every <em>it</em> &mdash; every particle, every field of force, even the space-time continuum itself &mdash; derives its function, its meaning, its very existence &hellip; from the apparatus-elicited answers to yes-or-no questions, binary choices, <em>bits</em>.&rdquo;</p>
+            <footer>&mdash; John Archibald Wheeler, 1989</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span data-year>2026</span> Stephanie Halbrook &middot; <span class="mono">observe &rarr; resolve</span></p>
+  </footer>
+
+  <script src="js/resolve.js" defer></script>
+  <script src="js/field.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
