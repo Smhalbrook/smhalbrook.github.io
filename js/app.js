@@ -28,7 +28,7 @@
     field = new Field(canvas, { nodes: nodes });
     field.setReduced(isReduced());
     if (!isReduced()) field.start();
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { field.measureNodes(); if (isReduced()) field.draw(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { field.layoutNodes(); if (isReduced()) field.draw(); });
   }
   var yr = document.querySelector('[data-year]'); if (yr) yr.textContent = new Date().getFullYear();
 

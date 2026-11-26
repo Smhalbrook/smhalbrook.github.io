@@ -105,14 +105,24 @@ p { margin: 0 0 var(--s0); }
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: radial-gradient(120% 80% at 50% 40%, transparent 50%, rgb(0 0 0 / .55));
 }
-.field__intro { position: relative; padding: calc(var(--s4) + var(--s0)) var(--s1) 0; max-width: 34rem; pointer-events: none; }
-.field__intro > * { pointer-events: auto; }
+.field__intro {
+  position: relative; z-index: 1;
+  padding: calc(var(--s4) + var(--s0)) var(--s1) 0; max-width: 34rem;
+  pointer-events: none;
+}
+.field__intro::before {
+  /* soft veil so the star field never competes with the typography */
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: -2.25rem -2.5rem -2rem -1.75rem;
+  background: radial-gradient(120% 95% at 28% 40%, rgb(7 8 10 / .9) 0%, rgb(7 8 10 / .62) 46%, rgb(7 8 10 / 0) 74%);
+}
+.field__intro > * { pointer-events: auto; position: relative; }
 .field__title { font-size: var(--step-3); letter-spacing: -.015em; margin-bottom: var(--s1); font-weight: 400; }
 .field__lede { color: var(--muted); max-width: 26rem; }
 .field__status { line-height: 1.5; position: absolute; left: var(--s1); bottom: max(var(--s1), env(safe-area-inset-bottom)); margin: 0; font: var(--step--1) var(--font-mono); color: var(--faint); letter-spacing: .08em; }
 
 /* ---------- node ---------- */
-.nodes { position: absolute; inset: 0; pointer-events: none; }
+.nodes { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
 .node {
   --x: 50%; --y: 50%; --mx: var(--x); --my: var(--y);
   position: absolute; left: var(--mx); top: var(--my); transform: translate(-11px, -50%);
@@ -137,6 +147,9 @@ p { margin: 0 0 var(--s0); }
   .node { left: var(--x); top: var(--y); }
   .field__intro { padding: calc(var(--s4) + var(--s2)) var(--s3) 0; }
   .field__status { left: var(--s3); }
+  /* no-JS fallback: the artistic seed for Portfolio sits on the hero on
+     typical laptop widths, so park it in the free column instead. */
+  .no-js .node[data-node="portfolio"] { left: 58%; top: 58%; }
 }
 
 /* ---------- resolve reveal ---------- */
