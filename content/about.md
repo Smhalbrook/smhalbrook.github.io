@@ -11,6 +11,8 @@ I believe things are built bit by bit. Small pieces of information add up to mea
 
 At home I've been with my partner for 16 years, and this year we celebrated 9 years of marriage. Together we're raising five kids, three stepkids and two of my own, ranging from 13 to 23. Family comes before almost everything else, so a good part of my week goes to cheering on my daughter at cheer and stunt and my son at soccer.
 
-Whatever time is left goes to my curiosity. I love researching just about anything, especially science, the brain, and AI. When I find a spare moment, I'm playing Pokémon, The Sims, Diablo, or a good FPS, hiking a trail, traveling somewhere new, or reading a good book.
+Whatever time is left goes to my curiosity. I love researching just about anything, especially science, the brain, and AI. When I find a spare moment, I'm playing Pokémon games, The Sims, Diablo, or a good FPS, hiking a trail, traveling somewhere new, or reading a good book.
 
 If something here resonates, whether it's a collaboration, a conversation, or just a shared interest, let's connect.
+
+You can email me at : []
