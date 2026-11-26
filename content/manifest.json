@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26T20:29:28.519Z",
+  "generated": "2026-11-26T22:22:19.302Z",
   "projects": [
     {
       "title": "Signal From Noise",
@@ -45,18 +45,11 @@
   ],
   "journal": [
     {
-      "title": "The Participatory Universe",
-      "date": "2026-11-03",
-      "summary": "PLACEHOLDER — A second sample entry. Journal entries are plain Markdown files in content/journal/, sorted newest first.",
-      "slug": "11-03-participatory-universe",
-      "file": "content/journal/2026-11-03-participatory-universe.md"
-    },
-    {
-      "title": "It From Bit",
-      "date": "2026-10-12",
-      "summary": "PLACEHOLDER — A sample journal entry on why Wheeler's idea that reality emerges from information resonates. Replace with your own words.",
-      "slug": "10-12-it-from-bit",
-      "file": "content/journal/2026-10-12-it-from-bit.md"
+      "title": "Thanksgiving 2026",
+      "date": "2026-11-26",
+      "summary": "Thanksgiving In the Snow. Clear thoughts and gratitude.",
+      "slug": "11-26-thanksgiving-2026",
+      "file": "content/journal/2026-11-26-thanksgiving-2026.md"
     }
   ],
   "about": {
